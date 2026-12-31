@@ -1,4 +1,8 @@
-# 随手查词 · SuishouCidian
+# 随手查词 · LookupBar
+
+**查词、换算、计算，随手即得。**
+
+*Words, units, and calculations at your fingertips.*
 
 一个 macOS 菜单栏查询工具。按 **⌥ D** 呼出，输入词语、带单位的数字或算式，按 **Esc** 回到原来的应用。
 
@@ -21,6 +25,13 @@
 
 需要 macOS 14 或更高版本，以及包含 macOS SDK 的完整 Xcode。首次启动 Xcode 时按提示完成组件安装。工程使用 Swift、AppKit 和 SwiftUI，无第三方代码依赖。
 
+可直接[下载源码](https://github.com/xingyuanyinyou/LookupBar/archive/refs/heads/main.zip)并解压，或用 Git 克隆仓库。
+
+```bash
+git clone https://github.com/xingyuanyinyou/LookupBar.git
+cd LookupBar
+```
+
 在项目根目录运行以下命令，可在本机生成 Apple 芯片和 Intel 双架构的应用。构建脚本使用本地临时签名，无需付费开发者团队。
 
 ```bash
@@ -29,7 +40,7 @@ bash build.sh
 open "build/DerivedData/Build/Products/Release/随手查词.app"
 ```
 
-也可以打开 `Suishou.xcodeproj`，选择 `Suishou` 和 `My Mac`，按 ⌘R 运行。若已有同名应用正在运行，先从菜单栏退出，避免快捷键冲突。自用时可将编译好的应用移到“应用程序”目录。
+也可以打开 `LookupBar.xcodeproj`，选择 `LookupBar` 和 `My Mac`，按 ⌘R 运行。若已有同名应用正在运行，先从菜单栏退出，避免快捷键冲突。自用时可将编译好的应用移到“应用程序”目录。
 
 ## 使用
 

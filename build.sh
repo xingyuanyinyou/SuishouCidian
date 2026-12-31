@@ -2,7 +2,7 @@
 # Local universal build with an ad-hoc signature. No signing team or network fetch.
 set -euo pipefail
 cd "$(dirname "$0")"
-xcodebuild -project Suishou.xcodeproj -scheme Suishou \
+xcodebuild -project LookupBar.xcodeproj -scheme LookupBar \
   -configuration Release -destination 'generic/platform=macOS' \
   -derivedDataPath "$PWD/build/DerivedData" \
   CODE_SIGN_INJECT_BASE_ENTITLEMENTS=NO CODE_SIGN_IDENTITY=- \
