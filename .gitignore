@@ -1,0 +1,34 @@
+# Xcode, compiler output and local builds
+.DS_Store
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+DerivedData/
+Derived/
+.build/
+build/
+.cache/
+*.app/
+*.xcarchive/
+*.dSYM/
+*.xccheckout
+*.xcscmblueprint
+*.ipa
+*.pkg
+*.dmg
+*.zip
+*.log
+
+# Local signing, personal configuration and credentials
+.env
+.env.*
+*.local.xcconfig
+*.p8
+*.p12
+*.pem
+*.key
+*.cer
+*.provisionprofile
+*.mobileprovision
+AuthKey_*
+hosts.yml
