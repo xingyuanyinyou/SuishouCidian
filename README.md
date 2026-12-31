@@ -57,6 +57,8 @@ open "build/DerivedData/Build/Products/Release/随手查词.app"
 | `Sources/Rates.swift` | 参考汇率解析、缓存和折算 |
 | `Tests/main.swift` | 可离线运行的回归测试 |
 
-## 许可状态
+## 开源许可
 
-尚未选择开源许可证。当前仓库用于私人维护。第三方数据的使用条款单列于 [NOTICE.md](NOTICE.md)。
+本项目的原创代码和文档采用 [MIT 许可证](LICENSE)。欢迎使用、修改和分发，也可以用于商业项目。分发软件副本或其中的实质性部分时，请保留版权声明和许可声明。
+
+内置的欧洲中央银行参考汇率数据遵循其来源条款，详见[数据来源与使用范围](NOTICE.md)。
